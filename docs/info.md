@@ -8,6 +8,7 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
+ini adalah mux 2: 1 
 
 Explain how your project works
 
