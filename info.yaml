@@ -1,6 +1,6 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id:     483727119453741057       # Set this to the ID of your Wokwi project (the number from the project's URL)
+  wokwi_id:     483664868766204929      # Set this to the ID of your Wokwi project (the number from the project's URL)
   title:        "mux 2 to 1"      # Project title
   author:       "Robby"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
